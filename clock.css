@@ -1,0 +1,10 @@
+.head{
+    display: flex;
+    background-color: black;
+    justify-content: center;
+    height:600px;
+    border-radius: 100%;
+    background-image:linear-gradient(red,blue);
+  
+}
+

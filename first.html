@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docu</title>
+    <style>
+        /*menu qismi uchun stillar*/
+   
+        .menu{
+         border-color: black;
+         margin: 40px;
+        }
+        .menu:hover{
+            color:red;
+        }
+        .a:hover{
+            position: sticky;
+            top:10px;
+            background-color: cyan;
+            color: red;
+           
+        }
+
+        .a{
+            text-decoration: none;
+            position: sticky;
+            top:10px;
+            text-align: center;
+            border-top: 10px;
+            color:black;
+            padding: 20px;
+            margin: 20px;
+            
+        
+        }
+        
+        /*header yani bosh qismi uchun stillar*/
+       h1{
+        position: sticky;
+        top:100px;
+        text-align: center;
+        background-color: rgb(16, 119, 209);
+        padding: 5px;
+        margin:5px;
+        border:5px solid black
+       }
+       .main-section{
+        position: sticky;
+        top:5px;
+        padding:10px;
+        height: 1000px;
+        left:100px;
+        margin-left: 50px;
+       }
+       
+       span{
+        background-color:rgb(11, 128, 136);
+        color:white
+       }
+       .button:hover{
+       
+        background-color: cadetblue;
+        color: black;
+       }
+       .button2:hover{
+        background-color:cadetblue ;
+        color:black;
+        
+       }
+       .cards {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 50px;
+        margin-left: 50px;
+       }
+       .card {
+       
+        width: 50%;
+       }
+    </style>
+</head>
+<body>
+    <!--heder qismi uchun-->
+    <header>
+        <h1>Notebook</h1>
+    </header>
+            <!--menyu qismi uchun-->
+            <nav class="a">
+                <a class="menu"href="Homepages">Homepages</a>
+                <a class="menu"href="About">About</a>
+                <a class="menu"href="Catagories">Catagories</a>
+                <a class="menu"href="Pages">Pages</a>
+            </nav>
+            <!--bu section yani asosiy qismi uchun-->
+            <section class="main-section">
+                <h3><span>Featured</span> This Month</h3>
+                <div class="cards">
+                    <div class="card">
+                        <button type="submit" class="button">Travel</button>
+                        <h2>Set Video Playback Speed<br> With Javascript</h2>
+                    </div>
+
+                    <div class="card">
+                        <button type="submit" class="button2">Travel</button>
+                        <h2>Design Is The Mix Of<br>Emotions</h2>
+                    </div>
+                </div>
+            </section>
+           
+                
+                
+          
+</body>
+</html>
